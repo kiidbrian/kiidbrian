@@ -4,7 +4,7 @@ Independent software and data engineer based in Edinburgh, UK.
 
 I build reliable product and data systems across fintech, banking, hospitality, education, church technology, and wellbeing. I work across full-stack engineering, data engineering, cloud platforms, product delivery, and technical leadership.
 
-I am the founder of [SuperReader Kids](https://superreaderkids.com), a children’s reading app, and I also build and maintain [Pacenta-Mate](https://admin.tsci.church), church management software for churches, with a public site at [admin.tsci.church](https://admin.tsci.church).
+I am the founder of [SuperReader Kids](https://superreaderkids.com), a children’s reading app, and I also build and maintain [Pacenta-Mate](https://admin.tsci.church), church management software for churches, with a public site at [tsci.church](https://tsci.church).
 
 [Website](https://brianpaintsil.dev) · [LinkedIn](https://www.linkedin.com/in/brianpaintsil)
 
