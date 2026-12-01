@@ -1,41 +1,63 @@
-### Hey there, welcome 👋
+# Brian Paintsil
 
-I am Brian, an avid Javascript (web, mobile) developer!
+Independent software and data engineer based in Edinburgh, UK.
 
-<a href="https://linkedin.com/in/brianpaintsil" rel="noreferrer" target="_blank"><img src="https://camo.githubusercontent.com/ac173dc0dc57e5f2019e108d9810d0b57d1479fbf172f5958b633458e8430f82/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c696e6b6564496e2d3042363543323f7374796c653d666c61742d737175617265266c6f676f3d6c696e6b6564696e266c6f676f436f6c6f723d7768697465" alt="LinkedIn"></img></a> <a href="mailto:braendadev@gmail.com" rel="noreferrer"><img src="https://camo.githubusercontent.com/b47c7b4d354364c436d4c4936b6aa49f9d930c93db5e12ab09b3d03b9dc23c91/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f456d61696c2d4541343333353f7374796c653d666c61742d737175617265266c6f676f3d676d61696c266c6f676f436f6c6f723d7768697465" alt="Gmail"></img></a> <a href="https://paapa.dev" rel="noreferrer" target="_blank"><img src="https://camo.githubusercontent.com/92fb6f6b7759faad0114ce0190d8d9d3f3f9e02c13ee20e1f812aa58aabfea24/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f426c6f672d4630373733413f7374796c653d666c61742d737175617265266c6f676f3d66697265666f782d62726f77736572266c6f676f436f6c6f723d7768697465" alt="Blog" target="blank"></img></a>
+I build reliable product and data systems across fintech, banking, hospitality, education, church technology, and wellbeing. I work across full-stack engineering, data engineering, cloud platforms, product delivery, and technical leadership.
 
+I am the founder of [SuperReader Kids](https://superreaderkids.com), a children’s reading app, and I also build and maintain [Pacenta-Mate](https://admin.tsci.church), church management software for churches, with a public site at [admin.tsci.church](https://admin.tsci.church).
 
-- 🔭 I’m currently working on 2 interesting web projects!
-- 🚀 I'm learning to build machine learning softwares and systems
-- 🧐 I'm also learning Svelte
-- 💬 Ask me about anything web and mobile
-- 😄 Pronouns: He/Him
-- 🌭 My dream: ```while(sleeping){money++;}```
+[Website](https://brianpaintsil.dev) · [LinkedIn](https://www.linkedin.com/in/brianpaintsil)
 
-My GitHub stats (powered by [github-readme-stats](https://github.com/anuraghazra/github-readme-stats)):
+## Now
 
+- Lead Engineer, TransformVXR — direct contract, Dec 2025–present
+- Senior Software Engineer, Goal.ai — direct contract, Jun 2026–present
+- Independent Software Engineer / Consultant — Brian Paintsil, self-employed
+- Consultant for a Ghanaian bank, building an internal asset management platform
+- Founder, SuperReader Kids — children’s reading app and API
+- Founder / Lead Engineer, Pacenta-Mate — church management software
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=kiidbrian&show_icons=true&bg_color=00000000)](https://github.com/anuraghazra/github-readme-stats)
+## Previously
 
-<!--
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra)](https://github.com/kiidbrian/github-readme-stats)
--->
+- Senior Software Engineer, Global Nomads Group — via Andela, 2022–2025
+  - Started as Senior Full-Stack Engineer, later focused on data engineering
+  - Worked with BigQuery, dbt, Fivetran, Airflow, Sigma, and cloud data infrastructure
+- Technical Lead, Stencil — direct contract, 2022–2024
+- Senior Software Engineer, SevenRooms, now part of DoorDash — via Andela, 2020–2022
+- Technical Team Lead, Cowry LLC — direct contract, 2019–2021
+- Software Engineer, Pluralsight — via Andela, 2019–2020
+- Senior Software Engineer, Andela — 2019–2025
+- Software Engineer, Hubtel, Accra — 2016–2019
+- Software Engineer, Nsano — 2015–2016
+- Rails Engineer, Nfortics — 2014–2015
+- Founder / Senior Software Engineer, BOX2SHIP — past venture
+- Founder / Lead Engineer, Flyritenow — past venture
+- Mentor, Codetrain — 2018–2019
+- Django trainer, Yielding Accomplished African Women — 2018
 
-<!-- 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=kiidbrian)](https://git.io/streak-stats) 
--->
+## Stack
 
-<!--
-**kiidbrian/kiidbrian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+TypeScript, JavaScript, Python, React, Node.js, Django, Flask, Storybook, PostgreSQL, BigQuery, dbt, Fivetran, Apache Airflow, Sigma, Docker, AWS, and cloud data platforms.
 
-Here are some ideas to get you started:
+## Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Personal site](https://brianpaintsil.dev)
+- [Pacenta-Mate / TSCI public site](https://tsci.church)
+- [SuperReader Kids](https://superreaderkids.com)
+- [eslint-config-kiidbrian](https://github.com/kiidbrian/eslint-config-kiidbrian) — shared ESLint config for TypeScript and JavaScript
+- [LegalKofi](https://github.com/kiidbrian/legalkofi_AI) — RAG app for legal professionals in Ghana
+
+## Writing
+
+I write at [brianpaintsil.dev](https://brianpaintsil.dev).
+
+## Education
+
+- M.Sc. Data Science, University of Stirling — 2023–2024
+- B.Sc. Computer Science, KNUST — 2010–2014
+
+## Links
+
+- Website: [brianpaintsil.dev](https://brianpaintsil.dev)
+- LinkedIn: [linkedin.com/in/brianpaintsil](https://www.linkedin.com/in/brianpaintsil)
+- GitHub: [github.com/kiidbrian](https://github.com/kiidbrian)
